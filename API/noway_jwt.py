@@ -52,8 +52,6 @@ app.run(debug=True)
 # salt = bcrypt.gensalt()
 # password = b'mysecretpassword'
 # password_hash1 = bcrypt.hashpw(password, salt)
-# password_hash = b"$2a$10$FhRYZElDQWRk0Ght6vrrxuirS72kjnnLkkN5yh7Dspbjxf3URVIaO"
-# password_hash = b"$2a$10$swR3ZkbBDcUyGShiHrmSteEgsPG/0ljyB3SkHGGGp7X/NxqevRL.6"
 
 # config = 'password'
 

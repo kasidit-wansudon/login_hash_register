@@ -21,7 +21,8 @@ class _MyAppState extends State<MyApp> {
       passwordF = TextEditingController();
   bool register = false;
   // Link API
-  String link = "https://b417-27-55-70-3.ap.ngrok.io/";
+  static const String link = String.fromEnvironment('API_URL',
+      defaultValue: 'http://localhost:5000/');
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
